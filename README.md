@@ -1,5 +1,14 @@
 # vkPhoton
 
+[![license MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![C++ 23](https://img.shields.io/badge/C%2B%2B-23-00599C?logo=cplusplus&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?logo=vulkan&logoColor=white)
+
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/makarov-mm/)
+[![Threads](https://img.shields.io/badge/Threads-000000?logo=threads&logoColor=white)](https://www.threads.net/@m.m.makarov)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/m.m.makarov/)
+
 A Vulkan compute pipeline that streams synthetic telescope frames and detects astronomical transients on the GPU. It is a small, self contained take on the kind of workload NVIDIA showed with cuPhoton: pull raw sensor data through a calibration and detection pipeline that lives entirely in device memory, and emit a science product at the other end. This one runs on an ordinary desktop GPU instead of a datacenter part, and it is built on Vulkan compute rather than CUDA.
 
 The compute runs headless by default and writes its results to disk. A `--view` flag adds a live window that streams the annotated frames as they are processed, using the same device.
